@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserva de Estudio</title>
+    <link rel="stylesheet" href="./Css/styles.css">
+</head>
+
+<body>
+    <div class="container">
+        
+        <header class="cabecera">
+            <!--<img src="./Imagenes/logo_FC1.png" alt="Logo Espacio Movistar" class="cabecera-img">-->
+            <img src="./Imagenes/Copilot_20260414_091832.png" alt="Logo Espacio Movistar" class="cabecera-img">
+            <h1 class="cabecera-titulo">Reservas de Estudios<br>Espacio Movistar</h1>
+        </header>
+
+
+        <form id="formReserva">
+
+            <label>Nombre del usuario</label>
+            <input type="text" id="nombre" required>
+            
+            <label>Estudio</label>
+                <select id="studio" required>
+                    <option value="1">Estudio 1</option>
+                    <option value="2">Estudio 2</option>
+                </select>
+
+            <label>Fecha de la reserva</label>
+            <input type="date" id="fecha" required>
+
+            <label>Correo electrónico</label>
+            <input type="email" id="correo" required>
+
+            <label>Teléfono</label>
+            <input type="tel" id="telefono" required>
+
+            <label>Tipo de reserva</label>
+            <select id="tipo_reserva">
+                <option value="rango">Por rango de horas</option>
+                <option value="dia">Todo el día</option>
+            </select>
+
+            <button type="button" id="btnDisponibles">🕒 Ver horarios disponibles</button>
+
+            <label>Hora de inicio</label>
+            <input type="time" id="hora_inicio" min="10:00" max="20:00" required>
+            <!--<input type="time" id="hora_inicio" required>-->
+
+            <label>Hora de fin</label>
+            <input type="time" id="hora_fin" min="11:00" max="21:00" required>
+            <!--<input type="time" id="hora_fin" required>-->
+
+            <label>Comentario</label>
+            <textarea id="comentario" rows="3" placeholder="📝 Escribe una nota opcional..."></textarea>
+
+            <button type="submit">💾 Guardar Reserva</button>
+            <a href="./Views/ver_reservas.html" class="btn-ver">📅 Ver Reservas</a>
+
+        </form>
+    </div>
+<!-- MODAL HORARIOS DISPONIBLES -->
+    <div id="modalHorarios" class="modal">
+        <div class="modal-content">
+            <span id="cerrarModal" class="close">&times;</span>
+            <h3>Horarios disponibles</h3>
+            <ul id="listaHorarios"></ul>
+        </div>
+    </div>
+
+    <script src="./Js/script.js"></script>
+   
+</body>
+</html>
+
+<!--
+✅
+💾
+⬇️⬆️⬅️➡️◀️↩️ 
+📥
+🔍
+-->

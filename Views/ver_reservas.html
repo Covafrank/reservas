@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Listado de Reservas</title>
+    <link rel="stylesheet" href="../Css/styles.css">
+</head>
+<body>
+
+    <div class="container_reservas">
+
+        <div class="header-reservas">
+            <h2>Reservas Registradas</h2>
+            <img src="../Imagenes/logo_FC1.png" alt="Logo" class="logo-reservas">
+        </div>
+
+        <!--Filtro para listar-->
+        <div class="filtro-container">
+            <label for="filtroEstudio">Filtrar por estudio:</label>
+            <select id="filtroEstudio">
+                <option value="">Todos</option>
+                <option value="1">🔍 Estudio 1</option>
+                <option value="2">🔍 Estudio 2</option>
+            </select>
+
+            <label for="filtroFecha">Fecha:</label>
+            <input type="date" id="filtroFecha">
+        </div>
+
+
+        <table id="tablaReservas">
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Estudio</th>
+                    <th>Fecha</th>
+                    <th>Inicio</th>
+                    <th>Fin</th>
+                    <th>Teléfono</th>
+                    <th>Email</th>
+                    <th>Comentario</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+
+        </table>
+
+        <div id="botonera">
+            <button id="btnAnterior">⬅️ Anterior</button>
+            <button id="btnSiguiente">➡️ Siguiente</button>
+            <button id="btnExportarExcel" class="btn-exportar">⬆️ Exportar a Excel</button>
+            <button onclick="window.location.href='../index.html'">↩️ Volver</button>
+        </div>
+        <span id="numPagina"></span>
+
+       
+    </div>
+
+    <!--<script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>-->
+    <script src="../Js/xlsx.full.min.js"></script>
+    <script src="../Js/reservas.js"></script>
+  
+</body>
+</html>
